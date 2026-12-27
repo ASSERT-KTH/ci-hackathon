@@ -7,7 +7,7 @@ At 22h00 we start performing ci art pieces prepared for the ci art hackathon. We
 
 - intro, B. Baudry. [video](https://www.youtube.com/watch?v=97plSIkBj4Q&t=11954s).
 - [CI poetry](https://github.com/KTH/ci-hackathon/tree/master/participants/monperrus), M. Monperrus. [video](https://www.youtube.com/watch?v=97plSIkBj4Q&t=12152s).
-- [CI gears](https://kth.github.io/ci-hackathon/solutions/Jacarte_bbaudry_ErikNatanael_gears/index.html), Erik, Benoit, Javier. [video](https://www.youtube.com/watch?v=97plSIkBj4Q&t=12791s).
+- [CI gears](https://assert-kth.github.io/ci-hackathon/solutions/Jacarte_bbaudry_ErikNatanael_gears/index.html), Erik, Benoit, Javier. [video](https://www.youtube.com/watch?v=97plSIkBj4Q&t=12791s).
 - [no code](https://github.com/KTH/ci-hackathon/tree/master/participants/obarais), O. Barais. [video](https://www.youtube.com/watch?v=97plSIkBj4Q&t=13156s).
 - [HareX](https://github.com/KTH/ci-hackathon/tree/master/participants/HarisAdzemovic_JAGARNAKEN), H. Adzemovic, A. Sandor. [video](https://www.youtube.com/watch?v=97plSIkBj4Q&t=13384s).
 - [music masters](https://xn--nl8h.haf.se/), Henrik & Axel. [video](https://www.youtube.com/watch?v=97plSIkBj4Q&t=13822s).

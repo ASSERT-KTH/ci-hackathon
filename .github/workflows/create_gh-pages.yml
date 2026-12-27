@@ -27,7 +27,7 @@ jobs:
     - run: gem install bundler
     - run: bundle install
     - name: Run python script to create jekyll page
-      run: python3 site_generator/generate.py https://kth.github.io/ci-hackathon
+      run: python3 site_generator/generate.py https://assert-kth.github.io/ci-hackathon
     - name: Run Jekyll
       run: bundle exec jekyll build --config _config_build.yml
 

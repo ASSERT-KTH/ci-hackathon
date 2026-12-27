@@ -1,4 +1,4 @@
-python3 site_generator/generate.py https://kth.github.io/ci-hackathon
+python3 site_generator/generate.py https://assert-kth.github.io/ci-hackathon
 
 bundle exec jekyll build --config _config_build.yml
 

@@ -30,7 +30,7 @@
 
     We will provide access to:
 
-   - light fixtures to have a ci-art light show. [More information about lights for ci-art](https://kth.github.io/ci-hackathon/lights.html).
+   - light fixtures to have a ci-art light show. [More information about lights for ci-art](https://assert-kth.github.io/ci-hackathon/lights.html).
    - an organ that can be controlled through a MIDI API. [More information about the organ MIDI API]().
    - a big screen to display pieces that are rendered on your laptop
    - speakers to play sound ci-art pieces
@@ -54,8 +54,8 @@
     
 - **What can CI art be?**
 
-    You can find inspiration of possible art pieces looking at the current proposals from the [CI art hackathon participating teams](https://kth.github.io/ci-hackathon/#participants).
-    You can also be inspired by other [pieces of software art](https://kth.github.io/ci-hackathon/inspiration.html).
+    You can find inspiration of possible art pieces looking at the current proposals from the [CI art hackathon participating teams](https://assert-kth.github.io/ci-hackathon/#participants).
+    You can also be inspired by other [pieces of software art](https://assert-kth.github.io/ci-hackathon/inspiration.html).
 
     Other questions? Please contact ci-hackathon@eecs.kth.se
 

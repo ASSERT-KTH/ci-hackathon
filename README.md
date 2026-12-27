@@ -12,7 +12,7 @@ For months, we prepare our prototypes about CI data and activity. On October 14 
 
 To participate to the hackathon, clone the repo, add a subfolder in the 'participants' folder, named with your github identifier(s) and simply make a pull-request on this repo. You will find more details about this in the [FAQ](https://github.com/KTH/ci-hackathon/blob/master/site/faq.md).
 
-The list of current participating teams and their ongoing CI art projects is available [here](https://kth.github.io/ci-hackathon/#participants).
+The list of current participating teams and their ongoing CI art projects is available [here](https://assert-kth.github.io/ci-hackathon/#participants).
 
 
 ## Program of October 14 2019
